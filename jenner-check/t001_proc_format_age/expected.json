@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-18T15:54:04Z",
+  "_captured_run_id": "r_bcab0491513b42ca97d36b8b71869c0f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: FORMAT agefmt defined (5 ranges).",
+    "NOTE: Wrote person (9 rows, 2 columns).",
+    "NOTE: PROC PRINT completed: 9 observations printed, 2 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_macro_year_output",
+  "source_file": "034.sas",
+  "source_blob_sha": "deff45f18d5e7c594d7808b4c8f65ad7a8a33159",
+  "source_commit": "23c5f49031e6f39c96db6a9e777dc00a81e1e0fa",
+  "notes": "%macro year_output(end_year) from 034.sas - builds a base 'year' dataset then uses a %do loop to emit one per-year subset dataset up to the macro argument. Fully self-contained in the source (no external dependency); called with %year_output(1905) and added two PROC PRINT calls so the run produces visible output. Verified reproducible across two POSTs (identical log/output)."
+}

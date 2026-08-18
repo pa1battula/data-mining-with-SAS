@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_proc_iml_matrix",
+  "source_file": "033.sas",
+  "source_blob_sha": "edd8b11c3e6b14732417aa82216b8a412f237173",
+  "source_commit": "23c5f49031e6f39c96db6a9e777dc00a81e1e0fa",
+  "notes": "PROC IML matrix algebra (add/sub/mult, transpose, horizontal/vertical join, determinant, inverse, trace, diag, eigenvalues/eigenvectors, solve) from 033.sas. Original reuses variable names (A, B) with different shapes across separate PROC IML steps; renamed the second block's A/B to A2/B2 to avoid collision when concatenated into one script - all literal matrix values are unchanged from the source."
+}

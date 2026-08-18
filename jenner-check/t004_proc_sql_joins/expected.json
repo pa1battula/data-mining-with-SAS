@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T15:55:48Z",
+  "_captured_run_id": "r_109aba12295246e089e51a94d2295cd6",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote lefttab (4 rows, 3 columns).",
+    "NOTE: Wrote righttab (4 rows, 3 columns).",
+    "NOTE: Wrote States (6 rows, 2 columns).",
+    "NOTE: PROC SQL statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
