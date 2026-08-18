@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_proc_sql_joins",
+  "source_file": "033.sas",
+  "source_blob_sha": "edd8b11c3e6b14732417aa82216b8a412f237173",
+  "source_commit": "23c5f49031e6f39c96db6a9e777dc00a81e1e0fa",
+  "notes": "PROC SQL inner/left/full/cross join examples plus a CASE expression over lefttab/righttab/states, all self-contained in 033.sas with inline datalines. Trimmed the states datalines from 11 to 6 rows and added explicit quit; after each PROC SQL step; logic and literal data values unchanged from the source."
+}

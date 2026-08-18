@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-18T15:56:29Z",
+  "_captured_run_id": "r_fe0d1029fae94e24bc8f703bed2c4cfe",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote assay (16 rows, 2 columns).",
+    "NOTE: PROC REG: processed 1 job(s) in batch",
+    "NOTE: PROC REG ODS Graphics generated."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

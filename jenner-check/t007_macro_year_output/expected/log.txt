@@ -1,0 +1,62 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA year
+
+
+NOTE: Wrote year (6 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA year_1900
+
+
+NOTE: Read 6 rows from year.
+NOTE: Wrote year_1900 (1 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA year_1901
+
+
+NOTE: Read 6 rows from year.
+NOTE: Wrote year_1901 (1 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA year_1902
+
+
+NOTE: Read 6 rows from year.
+NOTE: Wrote year_1902 (1 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA year_1903
+
+
+NOTE: Read 6 rows from year.
+NOTE: Wrote year_1903 (1 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA year_1904
+
+
+NOTE: Read 6 rows from year.
+NOTE: Wrote year_1904 (1 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA year_1905
+
+
+NOTE: Read 6 rows from year.
+NOTE: Wrote year_1905 (1 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=year
+
+NOTE: PROC PRINT completed: 6 observations printed, 1 variables
+NOTE: PROC PRINT data=year_1903
+
+NOTE: PROC PRINT completed: 1 observations printed, 1 variables

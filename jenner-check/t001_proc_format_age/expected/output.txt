@@ -1,0 +1,13 @@
+
+  Obs    Name      Age
+-----  ------  -------
+    1  John      Child
+    2  Jane      Adult
+    3  Joseph   Senior
+    4  Joshua  Teenage
+    5  Jenny     Child
+    6  Jacob     Adult
+    7  Joy       Adult
+    8  Jesse   Unknown
+    9  Jake     Senior
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_proc_format_age",
+  "source_file": "015.sas",
+  "source_blob_sha": "a6e6b374e61588ebf94dce1a73133b459682722b",
+  "source_commit": "23c5f49031e6f39c96db6a9e777dc00a81e1e0fa",
+  "notes": "Self-defined PROC FORMAT (agefmt) applied to an inline person/age dataset from 015.sas; fully self-contained in the original, no external dependency, no edits needed beyond isolating the block."
+}

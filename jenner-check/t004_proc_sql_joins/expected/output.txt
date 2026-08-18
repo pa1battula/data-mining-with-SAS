@@ -1,0 +1,65 @@
+
+  Obs  Continent  Export  Country
+-----  ---------  ------  -------
+    1  NA         wheat   Canada
+    2  EUR        corn    France
+    3  EUR        rice    Italy
+    4  AFR        oil     Egypt
+
+  Obs  Continent  Export  Country
+-----  ---------  ------  -------
+    1  NA         sugar   USA
+    2  EUR        corn    Spain
+    3  EUR        beets   Belgium
+    4  ASIA       rice    Vietnam
+
+Continent  Export  Country  Continent  Export  Country
+---------  ------  -------  ---------  ------  -------
+NA         wheat   Canada   NA         sugar   USA
+EUR        corn    France   EUR        corn    Spain
+EUR        rice    Italy    EUR        corn    Spain
+EUR        corn    France   EUR        beets   Belgium
+EUR        rice    Italy    EUR        beets   Belgium
+Continent  Export  Country  Continent  Export  Country
+---------  ------  -------  ---------  ------  -------
+NA         wheat   Canada   NA         sugar   USA
+EUR        corn    France   EUR        corn    Spain
+EUR        rice    Italy    EUR        corn    Spain
+EUR        corn    France   EUR        beets   Belgium
+EUR        rice    Italy    EUR        beets   Belgium
+AFR        oil     Egypt
+Continent  Export  Country  Continent  Export  Country
+---------  ------  -------  ---------  ------  -------
+NA         wheat   Canada   NA         sugar   USA
+EUR        corn    France   EUR        corn    Spain
+EUR        rice    Italy    EUR        corn    Spain
+EUR        corn    France   EUR        beets   Belgium
+EUR        rice    Italy    EUR        beets   Belgium
+                            ASIA       rice    Vietnam
+AFR        oil     Egypt
+Continent  Export  Country  Continent  Export  Country
+---------  ------  -------  ---------  ------  -------
+NA         wheat   Canada   NA         sugar   USA
+NA         wheat   Canada   EUR        corn    Spain
+NA         wheat   Canada   EUR        beets   Belgium
+NA         wheat   Canada   ASIA       rice    Vietnam
+EUR        corn    France   NA         sugar   USA
+EUR        corn    France   EUR        corn    Spain
+EUR        corn    France   EUR        beets   Belgium
+EUR        corn    France   ASIA       rice    Vietnam
+EUR        rice    Italy    NA         sugar   USA
+EUR        rice    Italy    EUR        corn    Spain
+EUR        rice    Italy    EUR        beets   Belgium
+EUR        rice    Italy    ASIA       rice    Vietnam
+AFR        oil     Egypt    NA         sugar   USA
+AFR        oil     Egypt    EUR        corn    Spain
+AFR        oil     Egypt    EUR        beets   Belgium
+AFR        oil     Egypt    ASIA       rice    Vietnam
+Name     Continent      Region
+-------  -------------  ----------------
+Indiana  North America  Continental U.S.
+Chile    South America  None
+Sweden   Europia        None
+Iraq     Asia           None
+Chad     Africa         None
+Palau    Oceania        Pacific Islands

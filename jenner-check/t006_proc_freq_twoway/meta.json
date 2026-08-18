@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_proc_freq_twoway",
+  "source_file": "023.sas",
+  "source_blob_sha": "2f8bf7818276961bc107542828856953f7e61a27",
+  "source_commit": "23c5f49031e6f39c96db6a9e777dc00a81e1e0fa",
+  "notes": "Two-way and three-way PROC FREQ crosstabs with custom PROC FORMAT bucketing (htfmt/wtfmt) from 023.sas. Original reads dt.diabetes from an external SAS libname not present in the repo; substituted a 12-row synthetic inline dataset (fabricated sex/height/weight values, not real patient data) with the same column shape so the same PROC FREQ + FORMAT steps run unmodified."
+}

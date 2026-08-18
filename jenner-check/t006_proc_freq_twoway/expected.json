@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-18T15:56:58Z",
+  "_captured_run_id": "r_c62096526553424ebac88f5cc12b3c95",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote diabetes (12 rows, 3 columns).",
+    "NOTE: FORMAT wtfmt defined (3 ranges).",
+    "NOTE: FORMAT htfmt defined (3 ranges)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

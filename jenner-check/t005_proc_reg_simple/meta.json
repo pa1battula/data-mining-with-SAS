@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_proc_reg_simple",
+  "source_file": "029.sas",
+  "source_blob_sha": "dbb3e065f051e725a58d6f253c266a03139fa4af",
+  "source_commit": "23c5f49031e6f39c96db6a9e777dc00a81e1e0fa",
+  "notes": "Simple linear regression (PROC REG, model absorb = concen / p, clm cli) from 029.sas. Original reads a fixed external Assay.txt not present in the repo; substituted a 16-row inline dataset with a realistic DNase-assay concen/absorb shape so the same two PROC REG steps run unmodified. Mock data only, not the author's real values."
+}

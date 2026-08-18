@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_do_loop_array",
+  "source_file": "020.sas, 021.sas",
+  "source_blob_sha": "247bf903e33be865a23b7c47def1774c208ebe96",
+  "source_commit": "23c5f49031e6f39c96db6a9e777dc00a81e1e0fa",
+  "notes": "Compound-interest DO loop (single and nested) and an ARRAY-based Fahrenheit-to-Celsius conversion, both self-contained in 020.sas/021.sas with inline data. Added PROC PRINT calls after each DATA step so the run produces visible output; no logic changed."
+}

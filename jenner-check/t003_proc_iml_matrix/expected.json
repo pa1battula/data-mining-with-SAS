@@ -1,0 +1,12 @@
+{
+  "_captured_at": "2026-08-18T15:55:19Z",
+  "_captured_run_id": "r_52d80ff03ef44cce99218a1bad0778dd",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC IML",
+    "NOTE: PROC IML elapsed:"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
